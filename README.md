@@ -54,7 +54,7 @@
 <tr>
 <td width="38%">
 <a href="https://github.com/ZainMurtaza3532/Real-Estate-Website">
-<img src="./1794032225328.png" width="100%" alt="Real Estate Website"/>
+<img src="./Gemini_Generated_Image_560yb8560yb8560y.jpg" width="100%" alt="Real Estate Website"/>
 </a>
 </td>
 <td width="62%">
