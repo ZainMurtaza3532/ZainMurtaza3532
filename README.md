@@ -54,7 +54,7 @@
 <tr>
 <td width="38%">
 <a href="https://github.com/ZainMurtaza3532/Real-Estate-Website">
-<img src="./assets/real-estate.png" width="100%" alt="Real Estate Website"/>
+<img src="./1794032225328.png" width="100%" alt="Real Estate Website"/>
 </a>
 </td>
 <td width="62%">
@@ -70,7 +70,7 @@
 <tr>
 <td>
 <a href="https://github.com/ZainMurtaza3532/AI-Career-Coach-Platform">
-<img src="./assets/ai-career-coach.png" width="100%" alt="AI Career Coach"/>
+<img src="./1794033117335.jpg" width="100%" alt="AI Career Coach"/>
 </a>
 </td>
 <td>
@@ -86,7 +86,7 @@
 <tr>
 <td>
 <a href="https://github.com/ZainMurtaza3532/Drive-Cloude-Storage-Project">
-<img src="./assets/drive-cloud-storage.png" width="100%" alt="Drive Cloud Storage"/>
+<img src="./1792220761768.jpg" width="100%" alt="Drive Cloud Storage"/>
 </a>
 </td>
 <td>
