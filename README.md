@@ -135,22 +135,6 @@ A real-time employee management platform featuring AI integration, employee mana
 </td>
 </tr>
 
-<tr>
-<td>
-
-<img src="https://placehold.co/600x350/161b22/00bc7d?text=AI+Stone+Paper+Scissors" width="100%" alt="AI Stone Paper Scissors"/>
-
-</td>
-<td>
-
-### ✊ AI Stone Paper Scissors
-
-An interactive AI-powered Stone Paper Scissors game project.
-
-🔗 Live Demo: Add deployment URL
-
-</td>
-</tr>
 
 <tr>
 <td>
