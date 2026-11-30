@@ -160,18 +160,6 @@ A full-stack task management platform featuring Kanban boards, workspaces, role-
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ZainMurtaza3532&show_icons=true&theme=transparent&title_color=00bc7d&icon_color=00bc7d&text_color=8b949e&hide_border=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZainMurtaza3532&layout=compact&theme=transparent&title_color=00bc7d&text_color=8b949e&hide_border=true" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=ZainMurtaza3532&theme=transparent&hide_border=true&ring=00bc7d&fire=00bc7d&currStreakLabel=00bc7d" alt="GitHub streak"/>
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
