@@ -155,7 +155,7 @@ An interactive AI-powered Stone Paper Scissors game project.
 <tr>
 <td>
 
-<img src="https://placehold.co/600x350/161b22/00bc7d?text=TaskFlow+Pro" width="100%" alt="Task Manager App"/>
+<img src="./1792261501009.jpg" width="100%" alt="TaskFlow Pro - Task Manager"/>
 
 </td>
 <td>
