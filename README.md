@@ -133,49 +133,6 @@ A secure cloud storage platform for file management, sharing, authentication and
 
 </td>
 </tr>
-
-<tr>
-<td>
-
-<img src="https://placehold.co/600x350/161b22/00bc7d?text=Employee+Management+System" width="100%" alt="Employee Management System"/>
-
-</td>
-<td>
-
-### 👨‍💼 AI-Powered Employee Management System
-
-A real-time employee management platform featuring AI integration, employee management, role-based access and organizational workflows.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI"/>
-
-🔗 Live Demo: Add deployment URL
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<img src="./1792261501009.jpg" width="100%" alt="TaskFlow Pro - Task Manager"/>
-
-</td>
-<td>
-
-### 📋 TaskFlow Pro – Task Manager
-
-A full-stack task management platform featuring Kanban boards, workspaces, role-based access, analytics, real-time notifications and AI task suggestions.
-
-<img src="https://img.shields.io/badge/MERN-Stack-47A248?style=flat-square" alt="MERN"/>
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO"/>
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
-
-🔗 [Live Demo](https://task-manager-app-theta-blue.vercel.app/)
-
-</td>
-</tr>
 </table>
 
 ---
