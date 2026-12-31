@@ -8,7 +8,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00BC7D&center=true&vCenter=true&width=720&lines=Full+Stack+Engineer;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Express.js+%7C+REST+APIs;MongoDB+%7C+Firebase+%7C+Supabase;Building+High-Performance+Web+Apps" alt="Typing SVG"/>
 </a>
 
-
 </div>
 
 ---
@@ -51,14 +50,14 @@ I build resilient, high-performance web systems with clean, intuitive interfaces
 <tr>
 <td width="38%">
 <a href="https://rehome-city.zainmurtaza.dev/">
-<img src="./Gemini_Generated_Image_560yb8560yb8560y.jpg" width="100%" alt="Real Estate Website"/>
+<img src="./Real-Estate-Website%20img.jpg" width="100%" alt="Real Estate Website"/>
 </a>
 </td>
 <td width="62%">
 
-### 🏡 Real Estate Website
+### 🏡 Real Estate Website (HavenStone Estates)
 
-A modern real estate platform for property discovery, listings, management and user interactions.
+A modern luxury real estate platform for property discovery, listings, management and user interactions.
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
@@ -66,6 +65,28 @@ A modern real estate platform for property discovery, listings, management and u
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
 
 🔗 [Live Demo](https://rehome-city.zainmurtaza.dev/)
+
+</td>
+</tr>
+
+<tr>
+<td>
+<a href="https://nsct.zainmurtaza.dev/">
+<img src="./NSCT-Preparation-Platform%20img.jpeg" width="100%" alt="NSCT Prep 2027 - Preparation Platform"/>
+</a>
+</td>
+<td>
+
+### 🎓 NSCT Prep 2027 – Preparation Platform
+
+Pakistan's comprehensive EdTech platform for NSCT 2027 test preparation featuring structured courses, practice tracks, and official paper format mock tests.
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+
+🔗 [Live Demo](https://nsct.zainmurtaza.dev/)
 
 </td>
 </tr>
@@ -135,7 +156,6 @@ A real-time employee management platform featuring AI integration, employee mana
 </td>
 </tr>
 
-
 <tr>
 <td>
 
@@ -159,7 +179,6 @@ A full-stack task management platform featuring Kanban boards, workspaces, role-
 </table>
 
 ---
-
 
 ## 🤝 Let's Connect
 
